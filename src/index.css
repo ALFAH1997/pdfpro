@@ -1,0 +1,4 @@
+/* Base reset — our full styles are in src/styles/main.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
